@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bidur Rupakheti | Digital Card</title>
+    <style>
+        /* 1. Reset and Background */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', -apple-system, sans-serif; }
+        
+        body { 
+            display: flex; justify-content: center; align-items: center; 
+            min-height: 100vh; 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+        }
+
+        /* 2. The Glass Card Effect */
+        .card { 
+            position: relative;
+            width: 380px; 
+            background: rgba(255, 255, 255, 0.95); 
+            backdrop-filter: blur(10px); 
+            padding: 40px 30px; 
+            border-radius: 24px; 
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2); 
+            text-align: center;
+            overflow: hidden;
+        }
+
+        /* Accent bar at the top */
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 6px;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+        }
+
+        /* 3. Profile Image */
+        .profile-img { 
+            width: 100px; height: 100px; 
+            border-radius: 50%; 
+            object-fit: cover; 
+            margin-bottom: 15px; 
+            border: 4px solid #fff;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        /* 4. Typography */
+        h1 { font-size: 26px; font-weight: 800; color: #1a202c; margin-bottom: 4px; }
+        .subtitle { color: #764ba2; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 25px; }
+
+        /* 5. Info Section */
+        .info-container { text-align: left; background: #f8fafc; padding: 20px; border-radius: 16px; }
+        
+        .info-row { margin-bottom: 15px; }
+        .info-row:last-child { margin-bottom: 0; }
+        
+        .label { font-size: 10px; font-weight: 700; color: #a0aec0; text-transform: uppercase; display: block; margin-bottom: 2px; }
+        .value { font-size: 15px; color: #2d3748; font-weight: 500; word-break: break-all; }
+
+        /* 6. Hover Animation */
+        .card { transition: transform 0.3s ease; cursor: default; }
+        .card:hover { transform: translateY(-10px); }
+
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <img src="https://placeholder.com" alt="Bidur Rupakheti" class="profile-img">
+        
+        <h1>Bidur Rupakheti</h1>
+        <p class="subtitle">University Student</p>
+        
+        <div class="info-container">
+            <div class="info-row">
+                <span class="label">Student Identification</span>
+                <span class="value">#2026300025</span>
+            </div>
+            <div class="info-row">
+                <span class="label">Academic Email</span>
+                <span class="value">bidur06@stu.ac.kr</span>
+            </div>
+            <div class="info-row">
+                <span class="label">Institution</span>
+                <span class="value">Seoul Theological University (STU)</span>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
